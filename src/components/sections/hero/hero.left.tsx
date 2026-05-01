@@ -18,7 +18,7 @@ const HeroLeft = (props: IProps) => {
   };
   const handleDownload = () => {
     openInNewTab(
-      "https://drive.google.com/file/d/1dIeU557-dil7oFZByU5T4mbj0bBmckhr/view?usp=drive_link",
+      "https://drive.google.com/file/d/1Npq2iv-tY32-DlJsGo7-7kIyzFusucff/view?usp=drive_link",
     );
   };
   return (
