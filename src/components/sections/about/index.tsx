@@ -20,14 +20,14 @@ const About = () => {
           </h3>
           <div>
             <div>
-              <p> Hi Everyone, I am HoiDanIT from Hanoi, VietNam.</p>
+              <p> Hi Everyone, I am Duc from Thanh Hoa, VietNam.</p>
 
-              <p> I am currently employed as a a freelance dev (start-up).</p>
+              <p> I am currently an intern.</p>
 
               <p>
                 {" "}
-                I have completed Bachelor's degree in Software Engineer at Hanoi
-                University of Science and Technology (HUST).
+                I am currently a fourth-year student at the Posts and
+                Telecommunications Institute of Technology.(PTIT).
               </p>
             </div>
           </div>
@@ -41,9 +41,10 @@ const About = () => {
           </div>
           <div>
             <p className="text-center brand-red">
-              "Pursuing Your Dreams Is How You Become Homeless ~.~"
+              " If you want to sit in a position no one else can sit in, you
+              must be able to endure emotions no one else can endure."
             </p>
-            <p className="text-center brand-red">--Jimmy O Yang</p>
+            <p className="text-center brand-red">Son Tung-MTP</p>
           </div>
         </Col>
         <Col
@@ -78,7 +79,7 @@ const About = () => {
                 <div className="p-3 relative">
                   <div className="experience-container">
                     <div className="duration-text">
-                      <p>20xx-20xx</p>
+                      <p>2023-Present</p>
                     </div>
                     <div className="details">
                       <div className="icon">
@@ -87,7 +88,8 @@ const About = () => {
                       <div className="info">
                         <p className="title">Softwaren Engineer</p>
                         <p className="company">
-                          Hanoi University of Science and Technology (HUST)
+                          Posts and Telecommunications Institute of Technology
+                          (PTIT)
                         </p>
                       </div>
                     </div>
@@ -103,12 +105,7 @@ const About = () => {
       <Row>
         <Col md={6} xs={12} className=" mt-md-5 mt-3">
           <h3 className="mb-md-5 mb-2">FIND ME ON </h3>
-          <SocialMedia
-            youtube={APP_DATA.YOUTUBE_URL}
-            facebook={APP_DATA.FACEBOOK_URL}
-            tiktok={APP_DATA.TIKTOK_URL}
-            udemy={APP_DATA.UDEMY_URL}
-          />
+          <SocialMedia facebook={APP_DATA.FACEBOOK_URL} />
         </Col>
         <Col
           md={6}

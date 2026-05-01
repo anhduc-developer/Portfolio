@@ -12,16 +12,14 @@ export const AppContextProvider = ({
 }) => {
   const [theme, setTheme] = useState<ThemeContextType>(() => {
     const initialTheme =
-      (localStorage.getItem("theme") as ThemeContextType) || "light";
+      (localStorage.getItem("theme") as ThemeContextType) || "dark";
     return initialTheme;
   });
 
   useEffect(() => {
-    const mode = localStorage.getItem("theme") as ThemeContextType;
-    if (mode) {
-      setTheme(mode);
-      document.documentElement.setAttribute("data-bs-theme", mode);
-    }
+    const mode = (localStorage.getItem("theme") as ThemeContextType) || "dark";
+    setTheme(mode);
+    document.documentElement.setAttribute("data-bs-theme", mode);
   }, []);
 
   return (

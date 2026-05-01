@@ -1,147 +1,114 @@
-import nestImg from 'assets/project/nestjs.png';
-import nextjsImg from 'assets/project/nextjs.jpeg';
-import reactNativeImg from 'assets/project/react-native.png';
-import reactUltimateImg from 'assets/project/react-ultimate.png';
-import springMvcImg from 'assets/project/spring-mvc.png';
-import springRestImg from 'assets/project/spring-rest.png';
-
+import portfolio from "assets/project/portfolio .png";
+import react from "assets/project/react-typescript.png";
+import bookGiftShop from "assets/project/book-gift.jpg";
+import typescript from "assets/project/typescript.png";
+import springMvcImg from "assets/project/spring-mvc.png";
+import job from "assets/project/job .png";
 export const APP_DATA = {
-    YOUTUBE_URL: "https://www.youtube.com/@hoidanit",
-    TIKTOK_URL: "https://www.tiktok.com/@hoidanit",
-    UDEMY_URL: "https://www.udemy.com/user/eric-7039/",
-    FACEBOOK_URL: "https://www.facebook.com/askITwithERIC/"
-}
+  FACEBOOK_URL: "https://www.facebook.com/tomorrowduc/",
+};
 
 export const EXPERIENCES = [
-    {
-        id: 1,
-        title: {
-            vi: "Lập Trình Viên",
-            en: "Fullstack Developer"
-        },
-        company: {
-            vi: "Công ty ABCXYZ Ltd.",
-            en: "ABCXYZ Ltd."
-        },
-        duration: {
-            vi: "Jan 2024 - Hiện tại",
-            en: "Jan 2024 - Present"
-        }
+  {
+    id: 3,
+    title: {
+      vi: "Dự án tự làm",
+      en: "Self Employed",
     },
-    {
-        id: 2,
-        title: {
-            vi: "Lập Trình Viên",
-            en: "Fullstack Developer"
-        },
-
-        company: {
-            vi: "Công ty F (freelancer)",
-            en: "F (freelancer)"
-        },
-        duration: {
-            vi: "Tháng 6/2022 - Tháng 1/2024",
-            en: "Jun 2022 - Jan 2024"
-        }
+    company: {
+      vi: "Học kiến thức mới mỗi ngày",
+      en: "Code and build something in everyday.",
     },
-    {
-        id: 3,
-        title: {
-            vi: "Dự án tự làm",
-            en: "Self Employed"
-        },
-        company: {
-            vi: "Học kiến thức mới mỗi ngày",
-            en: "Code and build something in everyday."
-        },
-        duration: {
-            vi: "Tháng 1/2020 - Hiện tại",
-            en: "Jan 2020 - Present"
-        }
-    }
-]
+    duration: {
+      vi: "Hiện tại",
+      en: "Present",
+    },
+  },
+];
 
 export const PROJECTS = [
-    {
-        id: 1,
-        imgPath: reactNativeImg,
-        title: "React Native Basic",
-        description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
-        githubLink: "https://hoidanit.vn/khoa-hoc/react-native-ultimate-phat-trien-ung-dung-mobile-66e7ab4578aaf477418cb538.html",
-        demoLink: "https://hoidanit.vn/khoa-hoc/react-native-ultimate-phat-trien-ung-dung-mobile-66e7ab4578aaf477418cb538.html"
-    },
-    {
-        id: 2,
-        imgPath: springRestImg,
-        title: "Java Spring REST",
-        description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
-        githubLink: "https://hoidanit.vn/khoa-hoc/java-spring-rest-ultimate-for-beginners-6631cb577353ab6861b188f6.html",
-        demoLink: "https://hoidanit.vn/khoa-hoc/java-spring-rest-ultimate-for-beginners-6631cb577353ab6861b188f6.html"
-    },
-    {
-        id: 3,
-        imgPath: springMvcImg,
-        title: "Java Spring MVC",
-        description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
-        githubLink: "https://hoidanit.vn/khoa-hoc/java-spring-mvc-ultimate-for-beginners-65ce0b770c05f4450fbd86ac.html",
-        demoLink: "https://hoidanit.vn/khoa-hoc/java-spring-mvc-ultimate-for-beginners-65ce0b770c05f4450fbd86ac.html"
-    },
-    {
-        id: 4,
-        imgPath: nextjsImg,
-        title: "React ProMax with Next.js",
-        description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
-        githubLink: "https://hoidanit.vn/khoa-hoc/react-pro-max-voi-nextjs-lam-chu-toan-dien-reactjs-hien-dai-65198100e6bafa8caad417a6.html",
-        demoLink: "https://hoidanit.vn/khoa-hoc/react-pro-max-voi-nextjs-lam-chu-toan-dien-reactjs-hien-dai-65198100e6bafa8caad417a6.html"
-    },
-    {
-        id: 5,
-        imgPath: nestImg,
-        title: "Nest.js Basic",
-        description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
-        githubLink: "https://hoidanit.vn/khoa-hoc/nestjs-voi-typescript-mongodb-sieu-de-64686ec6fb456bbb90663dd6.html",
-        demoLink: "https://hoidanit.vn/khoa-hoc/nestjs-voi-typescript-mongodb-sieu-de-64686ec6fb456bbb90663dd6.html"
-    },
-    {
-        id: 6,
-        imgPath: reactUltimateImg,
-        title: "React Ultimate",
-        description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
-        githubLink: "https://hoidanit.vn/khoa-hoc/react-ultimate-react-co-ban-tu-z-toi-a-640b50b96cc592d780aab976.html",
-        demoLink: "https://hoidanit.vn/khoa-hoc/react-ultimate-react-co-ban-tu-z-toi-a-640b50b96cc592d780aab976.html"
-    }
-]
-
+  {
+    id: 1,
+    imgPath: bookGiftShop,
+    title: "Book & Gift Shop",
+    description:
+      "Developed an e-commerce web application for selling books and gifts, featuring product listing, shopping cart, and order management functionalities. Focused on responsive UI and user-friendly experience.",
+    githubLink: "https://github.com/anhduc-developer/Book-Gift-Shop",
+    demoLink: "",
+  },
+  {
+    id: 2,
+    imgPath: job,
+    title: "Talent AI",
+    description:
+      "Built a backend RESTful API using Spring Boot with a clean layered architecture (Controller–Service–Repository). Implemented CRUD operations and integrated Spring Data JPA for efficient data management.",
+    tech: ["Java", "Spring Boot", "JPA", "REST API"],
+    githubLink: "https://github.com/anhduc-developer/Spring-Boot-RESTful-API",
+    demoLink: "",
+  },
+  {
+    id: 3,
+    imgPath: springMvcImg,
+    title: "Java Spring MVC",
+    description:
+      "Developed a web application using Spring MVC architecture, handling request routing, business logic, and view rendering. Applied MVC design pattern to improve code organization and maintainability.",
+    githubLink: "https://github.com/anhduc-developer/Spring-MVC",
+    demoLink: "",
+  },
+  {
+    id: 4,
+    imgPath: typescript,
+    title: "Ecommerce - Book",
+    description:
+      "Built an online bookstore application with features such as product browsing, shopping cart, and order processing. Focused on frontend development using modern JavaScript/TypeScript practices.",
+    githubLink: "https://github.com/anhduc-developer/Ecommerce",
+    demoLink: "https://github.com/anhduc-developer/Ecommerce",
+  },
+  {
+    id: 5,
+    imgPath: react,
+    title: "Manage Library & User",
+    description:
+      "Developed a library management system that allows users to manage books, users, and borrowing activities. Implemented CRUD operations and user management features to ensure efficient data handling.",
+    githubLink: "https://github.com/anhduc-developer/Library-Management",
+    demoLink: "https://github.com/anhduc-developer/Library-Management",
+  },
+  {
+    id: 6,
+    imgPath: portfolio,
+    title: "Portfolio",
+    description:
+      "Designed and developed a personal portfolio website to showcase projects and skills. Built with modern frontend technologies, focusing on performance, responsive design, and clean UI.",
+    githubLink: "https://github.com/anhduc-developer/Portfolio",
+    demoLink: "https://github.com/anhduc-developer/Portfolio",
+  },
+];
 export const SKILLS_DATA = [
-    'HTML',
-    'CSS',
-    'Javascript',
-    'Typescript',
-    'React',
-    'Next JS',
-    'Tailwind',
-    'MongoDB',
-    'MySQL',
-    'PostgreSQL',
-    'Git',
-    'AWS',
-    'Bootstrap',
-    'Docker',
-    'Go',
-    'Figma',
-    'Firebase',
-    'MaterialUI',
-    'Nginx',
-    'Strapi'
-  ]
-  
-  // Choose your skills from below. Make sure it's in the same format and spelled correctly.
-  // Couldn't find the required skills? Raise an issue on github at https://github.com/hhhrrrttt222111/developer-portfolio/issues/new
-  
-  
-  // AVAILABLE SKILLS
-  
-  /* 
+  "Java",
+  "HTML",
+  "CSS",
+  "Javascript",
+  "Typescript",
+  "React",
+  "MongoDB",
+  "MySQL",
+  "PostgreSQL",
+  "Git",
+  "Bootstrap",
+  "Docker",
+  "Figma",
+  "C++",
+  "Python",
+  "Numpy",
+  "C",
+];
+
+// Choose your skills from below. Make sure it's in the same format and spelled correctly.
+// Couldn't find the required skills? Raise an issue on github at https://github.com/hhhrrrttt222111/developer-portfolio/issues/new
+
+// AVAILABLE SKILLS
+
+/* 
     HTML
     CSS
     JS 
